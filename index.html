@@ -6,6 +6,7 @@
 <title>Волшебная Керала — страна Богов · Аюрведа-йога-ретрит, 10–21 марта 2027</title>
 <meta name="description" content="11 дней аюрведической панчакармы на берегу океана в Керале. Очищение тела, перезагрузка ума. Индивидуальная программа, йога и пранаямы. 10–21 марта 2027.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" as="image" href="img/yoga-beach-lighthouse.jpg" fetchpriority="high">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -111,13 +112,13 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
 .hero{
   min-height:100svh;display:flex;align-items:flex-end;
   color:var(--white);padding-bottom:clamp(3rem,7vw,5rem);
-  background:linear-gradient(180deg,rgba(58,36,24,.15) 0%,rgba(58,36,24,.1) 40%,rgba(58,36,24,.78) 100%),
+  background:linear-gradient(180deg,rgba(40,24,12,.5) 0%,rgba(40,24,12,.32) 38%,rgba(40,24,12,.9) 100%),
              url('img/yoga-beach-lighthouse.jpg') center 30%/cover no-repeat;
 }
 .hero .wrap{position:relative;z-index:2}
-.hero .eyebrow{color:var(--saffron)}
-.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);color:var(--white);margin-bottom:1rem;max-width:14ch}
-.hero .lede{font-size:clamp(1.05rem,2.4vw,1.4rem);max-width:34ch;margin-bottom:1.6rem;color:rgba(255,255,255,.92)}
+.hero .eyebrow{color:var(--saffron);text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);color:var(--white);margin-bottom:1rem;max-width:14ch;text-shadow:0 2px 22px rgba(0,0,0,.55)}
+.hero .lede{font-size:clamp(1.05rem,2.4vw,1.4rem);max-width:34ch;margin-bottom:1.6rem;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.5)}
 .hero-meta{display:flex;gap:1.4rem;flex-wrap:wrap;margin-bottom:1.8rem;font-weight:600}
 .hero-meta span{display:flex;align-items:center;gap:.45rem;font-size:1.05rem}
 .dot{width:6px;height:6px;border-radius:50%;background:var(--saffron)}
@@ -197,6 +198,17 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
 /* PRICING */
 .pricing{background:var(--white)}
 .price-note{max-width:60ch;color:var(--ink-soft);margin-bottom:.6rem}
+.tier-banner{margin:1.6rem 0 0;background:var(--ink);color:var(--ivory);border-radius:var(--radius);padding:1.5rem 1.6rem;display:flex;flex-direction:column;gap:1rem}
+.tb-title{font-family:'Cormorant',serif;font-size:1.5rem;color:var(--saffron)}
+.tier-rows{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.tier{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:1rem}
+.tier b{display:block;font-family:'Cormorant',serif;font-size:1.7rem;line-height:1;color:var(--ivory);margin-bottom:.35rem}
+.tier span{font-size:.88rem;color:rgba(251,246,236,.8)}
+.tier.best{border-color:var(--saffron);background:rgba(235,161,48,.14)}
+.tier.best b{color:var(--saffron)}
+.tier-hook{font-size:.95rem;color:rgba(251,246,236,.85)}
+.tier-hook b{color:var(--pistachio)}
+@media(max-width:760px){.tier-rows{grid-template-columns:1fr}}
 .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;margin-top:2.4rem}
 .price-card{
   border:1.5px solid rgba(181,87,46,.18);border-radius:var(--radius);padding:2rem 1.7rem;
@@ -210,6 +222,21 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
 .price-line .occ{font-size:.95rem;color:var(--ink-soft)}
 .price-line .val{font-family:'Cormorant',serif;font-size:1.7rem;font-weight:600;color:var(--ink)}
 .price-foot{margin-top:auto;padding-top:1.2rem;font-size:.84rem;color:var(--ink-soft)}
+
+/* per-hotel blocks */
+.hotel-block{margin-top:3.2rem;padding-top:3rem;border-top:1px solid rgba(181,87,46,.16)}
+.hotel-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.hotel-text h3{font-size:clamp(1.7rem,3.5vw,2.3rem);color:var(--terracotta-deep);margin-bottom:.2rem}
+.hotel-text .htag{font-family:'Golos Text';font-weight:700;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron-deep);display:block;margin-bottom:.7rem}
+.hotel-text p{color:var(--ink-soft);font-size:1rem}
+.hotel-feats{list-style:none;margin-top:1.1rem;display:flex;flex-direction:column;gap:.55rem}
+.hotel-feats li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink);font-size:.97rem}
+.hotel-feats li::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:var(--saffron);margin-top:4px}
+.hotel-photos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hotel-photos img{width:100%;height:100%;object-fit:cover;border-radius:10px;aspect-ratio:4/3}
+.hotel-photos img.big{grid-column:1 / -1;aspect-ratio:16/9}
+.hotel-block .price-grid{margin-top:2rem}
+.price-grid.single{grid-template-columns:repeat(auto-fit,minmax(260px,340px));justify-content:start}
 
 .incl-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem}
 .incl-box{background:var(--ivory-warm);border-radius:var(--radius);padding:1.8rem}
@@ -272,17 +299,8 @@ footer a:hover{text-decoration:underline}
 .thumbs img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
 
 /* scenery photo band */
-.scenery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0}
-.scenery img{width:100%;height:clamp(220px,32vw,360px);object-fit:cover}
-
-/* sticky mobile CTA */
-.sticky{
-  position:fixed;left:0;right:0;bottom:0;z-index:50;
-  background:rgba(251,246,236,.94);backdrop-filter:blur(8px);
-  border-top:1px solid rgba(181,87,46,.18);padding:.7rem 4vw;
-  display:none;gap:.7rem;box-shadow:0 -8px 24px -16px rgba(58,36,24,.5);
-}
-.sticky .btn{flex:1;justify-content:center;padding:.85rem 1rem;font-size:.95rem}
+.scenery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0}
+.scenery img{width:100%;height:clamp(200px,24vw,320px);object-fit:cover}
 
 @media(max-width:760px){
   .split{grid-template-columns:1fr}
@@ -290,10 +308,8 @@ footer a:hover{text-decoration:underline}
   .incl-grid{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr}
   .price-card.featured{transform:none}
-  .lodging{grid-template-columns:1fr}
+  .hotel-grid{grid-template-columns:1fr}
   .scenery{grid-template-columns:1fr 1fr}
-  .sticky{display:flex}
-  footer{padding-bottom:5.5rem}
   .pay{padding:1.6rem}
 }
 @media(prefers-reduced-motion:reduce){
@@ -340,6 +356,7 @@ footer a:hover{text-decoration:underline}
       <div class="card reveal"><span class="num">04</span><h3>Лишний вес и тяжесть</h3><p>Очищение и индивидуальная диета убирают отёчность и лишние килограммы естественно, без насилия над собой.</p></div>
       <div class="card reveal"><span class="num">05</span><h3>Ясность и спокойствие ума</h3><p>Йога, пранаямы и медитативные практики каждое утро — психоэмоциональная перезагрузка, а не только тело.</p></div>
       <div class="card reveal"><span class="num">06</span><h3>Океан и тишина</h3><p>Один из лучших пляжей юга Индии, тёплое море и солнце вместо снежной зимы — фон, в котором легко восстанавливаться.</p></div>
+      <div class="card reveal"><span class="num">07</span><h3>Перезагрузка привычек</h3><p>На фоне очищения и режима многие отмечают, что тяга к алкоголю, сигаретам и сладкому заметно ослабевает — телу проще выбрать лёгкость.</p></div>
     </div>
   </div>
 </section>
@@ -422,6 +439,7 @@ footer a:hover{text-decoration:underline}
   <img src="img/backwaters.jpg" alt="Пальмовые бэквотерс Кералы" loading="lazy">
   <img src="img/lighthouse-sea.jpg" alt="Маяк Ковалама с моря" loading="lazy">
   <img src="img/sunset.jpg" alt="Закат на пляже Ковалама" loading="lazy">
+  <img src="img/sunset2.jpg" alt="Вечернее море в Коваламе" loading="lazy">
 </div>
 
 <!-- PRICING -->
@@ -430,59 +448,84 @@ footer a:hover{text-decoration:underline}
     <span class="eyebrow reveal">Стоимость и проживание</span>
     <h2 class="reveal">Выберите размещение</h2>
     <p class="price-note reveal">Доступно два формата: <b>одноместный номер</b> — вы живёте один, или <b>двухместный для двоих, кто едет вместе</b> (супруги, подруги, мама с дочкой). Подселения к незнакомым людям нет — вы никогда не делите номер с тем, кого не знаете.</p>
-    <p class="price-note reveal" style="margin-bottom:0"><!-- TODO: подтвердить цены на 2027 --></p>
-    <div class="price-grid">
-      <div class="price-card featured reveal">
-        <span class="price-tag">Выбор большинства</span>
-        <h3>Prittwi Resort</h3>
-        <p class="room">Sea View · отель при клинике, 3-разовое аюрведическое питание</p>
-        <div class="price-line"><span class="occ">Одноместный</span><span class="val">2650 €</span></div>
-        <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">2150 € / чел.</span></div>
-        <p class="price-foot">11 ночей · вид на море · питание включено</p>
+    <div class="tier-banner reveal">
+      <div class="tb-title">Цена зависит от того, когда вы бронируете</div>
+      <div class="tier-rows">
+        <div class="tier best"><b>−150 €</b><span>Первым 5 участникам — скидка к любому тарифу ниже</span></div>
+        <div class="tier"><b>Базовая</b><span>Цена указана в карточках</span></div>
+        <div class="tier"><b>+100 €</b><span>При бронировании после 1 января 2027</span></div>
       </div>
-      <div class="price-card reveal">
-        <h3>Prittwi Resort</h3>
-        <p class="room">Panoramic Sea View · лучшие комнаты с панорамой океана</p>
-        <div class="price-line"><span class="occ">Одноместный</span><span class="val">2850 €</span></div>
-        <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">2450 € / чел.</span></div>
-        <p class="price-foot">11 ночей · панорама моря · питание включено</p>
+      <div class="tier-hook">Например, двухместное размещение в Gods Own Villa — <b>от 1500 €/чел.</b> для первых пяти участников.</div>
+      <!-- TODO: подтвердить базовые цены на 2027 -->
+    </div>
+    <!-- PRITTWI RESORT -->
+    <div class="hotel-block">
+      <div class="hotel-grid">
+        <div class="hotel-text reveal">
+          <span class="htag">Отель при клинике · вид на океан</span>
+          <h3>Prittwi Resort</h3>
+          <p>Доктор Унни много лет вкладывал душу в этот отель, создавая место, где царят гармония и тишина, созвучные природе. Звук морских волн, стрекот сверчков и пение птиц помогают полностью расслабиться. Отель отвечает высоким западным стандартам комфорта, построен из экологичных материалов и оснащён всем необходимым.</p>
+          <ul class="hotel-feats">
+            <li>Все номера в индивидуальном стиле, с собственным балконом и раздвижными стеклянными дверями от пола до потолка</li>
+            <li>Вид на Индийский океан и собственная ванная комната</li>
+            <li>3-разовое аюрведическое питание включено</li>
+            <li>Цветущий сад, шаговая доступность до клиники и пляжа</li>
+          </ul>
+        </div>
+        <div class="hotel-photos reveal">
+          <img class="big" src="img/lighthouse-beach.jpg" alt="Океан и маяк у Prittwi Resort" loading="lazy">
+          <img src="img/resort-bougainvillea.jpg" alt="Цветущий сад отеля" loading="lazy">
+          <img src="img/kovalam-beach.jpg" alt="Пляж рядом с отелем" loading="lazy">
+          <!-- TODO: добавить реальные фото номеров Prittwi Resort -->
+        </div>
       </div>
-      <div class="price-card reveal">
-        <h3>Gods Own Villa</h3>
-        <p class="room">Уютная вилла в зелени · доступный вариант размещения</p>
-        <div class="price-line"><span class="occ">Одноместный</span><span class="val">1850 €</span></div>
-        <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">1650 € / чел.</span></div>
-        <p class="price-foot">11 ночей · сад и тишина</p>
+      <div class="price-grid">
+        <div class="price-card featured reveal">
+          <span class="price-tag">Выбор большинства</span>
+          <h3>Sea View</h3>
+          <p class="room">Номер с видом на море, 3-разовое питание</p>
+          <div class="price-line"><span class="occ">Одноместный</span><span class="val">2650 €</span></div>
+          <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">2150 € / чел.</span></div>
+          <p class="price-foot">11 ночей · вид на море · питание включено</p>
+        </div>
+        <div class="price-card reveal">
+          <h3>Panoramic Sea View</h3>
+          <p class="room">Лучшие комнаты с панорамой океана</p>
+          <div class="price-line"><span class="occ">Одноместный</span><span class="val">2850 €</span></div>
+          <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">2450 € / чел.</span></div>
+          <p class="price-foot">11 ночей · панорама моря · питание включено</p>
+        </div>
       </div>
     </div>
 
-    <div class="lodging">
-      <article class="prop reveal">
-        <img class="prop-hero" src="img/lighthouse-beach.jpg" alt="Маяк Ковалама у моря рядом с Prittwi Resort" loading="lazy">
-        <div class="prop-body">
-          <span class="prop-tag">Отель при клинике · вид на море</span>
-          <h3>Prittwi Resort</h3>
-          <p>Отель доктора в шаговой доступности от клиники и пляжа. Светлые номера с кондиционером и видом на океан, трёхразовое аюрведическое питание. Удобно, когда хочется быть ближе к процедурам и морю.</p>
-          <div class="thumbs">
-            <img src="img/room-1.jpg" alt="Номер Prittwi Resort" loading="lazy">
-            <img src="img/room-2.jpg" alt="Номер Prittwi Resort с балконом" loading="lazy">
-            <img src="img/kovalam-beach.jpg" alt="Пляж рядом с отелем" loading="lazy">
-          </div>
-        </div>
-      </article>
-      <article class="prop reveal">
-        <img class="prop-hero" src="img/villa-heritage.jpg" alt="Gods Own Villa — здание в тропическом саду" loading="lazy">
-        <div class="prop-body">
-          <span class="prop-tag">Вилла в саду · уютный вариант</span>
+    <!-- GODS OWN VILLA -->
+    <div class="hotel-block">
+      <div class="hotel-grid">
+        <div class="hotel-text reveal">
+          <span class="htag">Отель рядом · уютный вариант</span>
           <h3>Gods Own Villa</h3>
-          <p>Атмосферная вилла в тропическом саду с бамбуковой рощей и рестораном под кронами деревьев. Просторные номера с кондиционером и спокойная, «домашняя» атмосфера — для тех, кому важнее тишина и зелень. <!-- TODO: уточнить расстояние до клиники/пляжа и удобства --></p>
-          <div class="thumbs">
-            <img src="img/room-gods.jpg" alt="Номер Gods Own Villa" loading="lazy">
-            <img src="img/garden-dining.jpg" alt="Ресторан в саду" loading="lazy">
-            <img src="img/bamboo-grove.jpg" alt="Бамбуковая роща на территории" loading="lazy">
-          </div>
+          <p>Отель в двух шагах от клиники. Просторные номера с собственным балконом и кондиционером, спокойная домашняя атмосфера. Питание не включено — при желании его можно брать отдельно в отеле при клинике (Prittwi Resort).</p>
+          <ul class="hotel-feats">
+            <li>Просторные номера с балконом и кондиционером</li>
+            <li>Близко к клинике и пляжу</li>
+            <li>Питание не включено, можно докупить в отеле при клинике</li>
+          </ul>
         </div>
-      </article>
+        <div class="hotel-photos reveal">
+          <img class="big" src="img/villa-night.jpg" alt="Gods Own Villa вечером" loading="lazy">
+          <img src="img/room-1.jpg" alt="Номер Gods Own Villa" loading="lazy">
+          <img src="img/room-2.jpg" alt="Номер Gods Own Villa с балконом" loading="lazy">
+        </div>
+      </div>
+      <div class="price-grid single">
+        <div class="price-card reveal">
+          <h3>Gods Own Villa</h3>
+          <p class="room">Номер с балконом, без питания</p>
+          <div class="price-line"><span class="occ">Одноместный</span><span class="val">1850 €</span></div>
+          <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">1650 € / чел.</span></div>
+          <p class="price-foot">11 ночей · рядом с клиникой · питание отдельно</p>
+        </div>
+      </div>
     </div>
 
     <div class="incl-grid">
@@ -491,7 +534,6 @@ footer a:hover{text-decoration:underline}
         <ul>
           <li>Проживание 11 ночей в выбранном размещении</li>
           <li>Аюрведа-программа на 11 дней, назначается врачом</li>
-          <li>Полное аюрведическое питание (для проживающих при клинике)</li>
           <li>Утренние практики йоги и пранаямы</li>
           <li>Экскурсия по программе</li>
           <li>Трансфер по программе</li>
@@ -628,12 +670,6 @@ footer a:hover{text-decoration:underline}
     </p>
   </div>
 </footer>
-
-<!-- sticky mobile CTA -->
-<div class="sticky">
-  <a class="btn btn-primary" href="https://t.me/yogaparavani" data-cta="tg">Telegram</a>
-  <a class="btn btn-wa" href="https://wa.me/79214117270" data-cta="wa">WhatsApp</a>
-</div>
 
 <script>
 // accordion
