@@ -3,7 +3,7 @@
 Одностраничный лендинг аюрведа-йога-ретрита в Кералу (10–21 марта 2027).
 Статика без сборщиков — работает на GitHub Pages «из коробки».
 
-Опубликован: <https://utromaya-code.github.io/kerala-retreat-2027/>
+Опубликован: <https://yogayurvedatur.ru/> (GitHub Pages, свой домен через файл `CNAME`)
 Заменяет страницу на telegra.ph: <https://telegra.ph/Volshebnaya-Kerala---strana-Bogov-10-02>
 
 ## Структура
@@ -13,8 +13,19 @@ kerala-retreat-2027/
 ├── index.html      — весь лендинг (CSS и JS встроены внутрь файла)
 ├── oferta.html     — публичная оферта + согласие на обработку ПДн (#pdn), черновик
 ├── favicon.svg
+├── CNAME           — кастомный домен yogayurvedatur.ru
+├── fonts/          — Cormorant + Golos Text (WOFF2, самохостинг)
 └── img/            — фото (JPG, оптимизированы)
 ```
+
+## Домен yogayurvedatur.ru — настройка DNS
+
+Файл `CNAME` в корне уже указывает GitHub Pages на домен. Со стороны регистратора домена нужно прописать записи (апекс-домен `yogayurvedatur.ru`):
+
+- 4 A-записи на IP GitHub Pages: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+- (опц.) `www` — CNAME на `utromaya-code.github.io`
+
+Затем в репозитории: Settings → Pages → Custom domain → `yogayurvedatur.ru` → Save, и включить **Enforce HTTPS** (после выпуска сертификата, обычно до часа).
 
 ## Как поменять количество мест
 

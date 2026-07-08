@@ -5,21 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Волшебная Керала — страна Богов · Аюрведа-йога-ретрит, 10–21 марта 2027</title>
 <meta name="description" content="11 дней аюрведической панчакармы на берегу океана в Керале. Очищение тела, перезагрузка ума. Индивидуальная программа, йога и пранаямы. 10–21 марта 2027.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="preload" as="image" href="img/yoga-beach-lighthouse.jpg" fetchpriority="high">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Волшебная Керала — страна Богов">
 <meta property="og:description" content="Аюрведа-йога-ретрит на берегу океана. 11 дней панчакармы, индивидуальная программа, йога и пранаямы. 10–21 марта 2027.">
-<meta property="og:image" content="https://utromaya-code.github.io/kerala-retreat-2027/img/lighthouse-sea.jpg">
-<meta property="og:url" content="https://utromaya-code.github.io/kerala-retreat-2027/">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://yogayurvedatur.ru/img/lighthouse-sea.jpg">
+<meta property="og:url" content="https://yogayurvedatur.ru/">
 <meta property="og:locale" content="ru_RU">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preload" as="image" href="img/lighthouse-sea.jpg" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-cyr.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/golostext-cyr.woff2" crossorigin>
 
 <!-- Schema.org Event -->
 <script type="application/ld+json">
@@ -36,18 +34,343 @@
     "name": "Ковалам, Керала, Индия",
     "address": { "@type": "PostalAddress", "addressLocality": "Kovalam", "addressRegion": "Kerala", "addressCountry": "IN" }
   },
-  "image": ["https://utromaya-code.github.io/kerala-retreat-2027/img/lighthouse-sea.jpg"],
+  "image": ["https://yogayurvedatur.ru/img/lighthouse-sea.jpg"],
   "description": "11 дней аюрведической панчакармы, йога и пранаямы на берегу океана в Керале.",
   "organizer": { "@type": "Person", "name": "Татьяна Ищенко", "url": "https://t.me/yogaparavani" },
   "offers": [
-    { "@type": "Offer", "name": "Gods Own Villa, 2-местный (для двоих)", "price": "1650", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" },
-    { "@type": "Offer", "name": "Prittwi Resort, Sea View, 1-местный", "price": "2650", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" },
-    { "@type": "Offer", "name": "Prittwi Resort, Panoramic Sea View, 1-местный", "price": "2850", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" }
+    { "@type": "Offer", "name": "Gods Own Villa, 2-местный (для двоих)", "price": "1700", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" },
+    { "@type": "Offer", "name": "Prittwi Resort, Sea View, 1-местный", "price": "2700", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" },
+    { "@type": "Offer", "name": "Prittwi Resort, Panoramic Sea View, 1-местный", "price": "2900", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" }
   ]
 }
 </script>
 
 <style>
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-italic-cyr-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-italic-cyr.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-italic-vie.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-italic-lat-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-italic-lat.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-cyr-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-cyr.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-vie.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-lat-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/cormorant-lat.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/cormorant-cyr-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/cormorant-cyr.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/cormorant-vie.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/cormorant-lat-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/cormorant-lat.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/cormorant-cyr-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/cormorant-cyr.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/cormorant-vie.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/cormorant-lat-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/cormorant-lat.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/golostext-cyr-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/golostext-cyr.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/golostext-lat-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/golostext-lat.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/golostext-cyr-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/golostext-cyr.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/golostext-lat-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/golostext-lat.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/golostext-cyr-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/golostext-cyr.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/golostext-lat-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/golostext-lat.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/golostext-cyr-ext.woff2') format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/golostext-cyr.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/golostext-lat-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/golostext-lat.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root{
   --saffron:#EBA130;
   --saffron-deep:#D98519;
@@ -59,6 +382,8 @@
   --ivory-warm:#F5ECDB;
   --smoke:#94A59A;       /* Pantone 15-6315 TCX Smoke Green */
   --smoke-pale:#D7DECF;
+  --olive:#8C9156;       /* оливковый фон блока стоимости */
+  --olive-pale:#E4E6CF;
   --ink:#3A2418;
   --ink-soft:#6B5341;
   --white:#fff;
@@ -112,8 +437,8 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
 .hero{
   min-height:100svh;display:flex;align-items:flex-end;
   color:var(--white);padding-bottom:clamp(3rem,7vw,5rem);
-  background:linear-gradient(180deg,rgba(40,24,12,.5) 0%,rgba(40,24,12,.32) 38%,rgba(40,24,12,.9) 100%),
-             url('img/yoga-beach-lighthouse.jpg') center 30%/cover no-repeat;
+  background:linear-gradient(180deg,rgba(40,24,12,.42) 0%,rgba(40,24,12,.28) 40%,rgba(40,24,12,.9) 100%),
+             url('img/lighthouse-sea.jpg') 30% 50%/cover no-repeat;
 }
 .hero .wrap{position:relative;z-index:2}
 .hero .eyebrow{color:var(--saffron);text-shadow:0 1px 10px rgba(0,0,0,.5)}
@@ -196,19 +521,20 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
 .tl-day{font-family:'Golos Text';font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron-deep)}
 
 /* PRICING */
-.pricing{background:var(--white)}
-.price-note{max-width:60ch;color:var(--ink-soft);margin-bottom:.6rem}
-.tier-banner{margin:1.6rem 0 0;background:var(--ink);color:var(--ivory);border-radius:var(--radius);padding:1.5rem 1.6rem;display:flex;flex-direction:column;gap:1rem}
-.tb-title{font-family:'Cormorant',serif;font-size:1.5rem;color:var(--saffron)}
-.tier-rows{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
-.tier{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:1rem}
-.tier b{display:block;font-family:'Cormorant',serif;font-size:1.7rem;line-height:1;color:var(--ivory);margin-bottom:.35rem}
-.tier span{font-size:.88rem;color:rgba(251,246,236,.8)}
-.tier.best{border-color:var(--saffron);background:rgba(235,161,48,.14)}
-.tier.best b{color:var(--saffron)}
-.tier-hook{font-size:.95rem;color:rgba(251,246,236,.85)}
-.tier-hook b{color:var(--pistachio)}
-@media(max-width:760px){.tier-rows{grid-template-columns:1fr}}
+.pricing{background:var(--olive)}
+.pricing .eyebrow{color:#F2EFD6}
+.pricing > .wrap > h2{color:#fff}
+.price-note{max-width:60ch;color:rgba(255,255,255,.92);margin-bottom:.6rem}
+.price-note b{color:#fff}
+
+/* первым 5 — скидка 150 € (отдельно выделено) */
+.early-banner{margin:1.6rem 0 0;background:var(--ivory);border:2px solid var(--saffron);border-radius:var(--radius);padding:1.2rem 1.5rem;display:flex;align-items:center;gap:1.2rem;box-shadow:var(--shadow)}
+.eb-badge{font-family:'Cormorant',serif;font-size:2.3rem;font-weight:600;color:#fff;background:var(--saffron);border-radius:14px;padding:.25rem 1.1rem;line-height:1.1;white-space:nowrap}
+.eb-text{display:flex;flex-direction:column}
+.eb-text b{font-size:1.15rem;color:var(--terracotta-deep)}
+.eb-text span{font-size:.95rem;color:var(--ink-soft)}
+@media(max-width:600px){.early-banner{flex-direction:column;align-items:flex-start;gap:.7rem}}
+
 .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;margin-top:2.4rem}
 .price-card{
   border:1.5px solid rgba(181,87,46,.18);border-radius:var(--radius);padding:2rem 1.7rem;
@@ -221,16 +547,23 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
 .price-line{display:flex;justify-content:space-between;align-items:baseline;padding:.55rem 0;border-top:1px dashed rgba(181,87,46,.25)}
 .price-line .occ{font-size:.95rem;color:var(--ink-soft)}
 .price-line .val{font-family:'Cormorant',serif;font-size:1.7rem;font-weight:600;color:var(--ink)}
+/* детализация цены по датам */
+.price-block{padding:.85rem 0;border-top:1px dashed rgba(181,87,46,.25)}
+.occ-label{font-weight:600;font-size:.96rem;color:var(--ink);margin-bottom:.4rem}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;padding:.12rem 0}
+.price-row span{font-size:.9rem;color:var(--ink-soft)}
+.price-row b{font-family:'Cormorant',serif;font-size:1.35rem;font-weight:600;color:var(--ink)}
+.price-row.after span,.price-row.after b{color:var(--terracotta)}
 .price-foot{margin-top:auto;padding-top:1.2rem;font-size:.84rem;color:var(--ink-soft)}
 
 /* per-hotel blocks */
-.hotel-block{margin-top:3.2rem;padding-top:3rem;border-top:1px solid rgba(181,87,46,.16)}
+.hotel-block{margin-top:3.2rem;padding-top:3rem;border-top:1px solid rgba(255,255,255,.22)}
 .hotel-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
-.hotel-text h3{font-size:clamp(1.7rem,3.5vw,2.3rem);color:var(--terracotta-deep);margin-bottom:.2rem}
-.hotel-text .htag{font-family:'Golos Text';font-weight:700;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--saffron-deep);display:block;margin-bottom:.7rem}
-.hotel-text p{color:var(--ink-soft);font-size:1rem}
+.hotel-text h3{font-size:clamp(1.7rem,3.5vw,2.3rem);color:#fff;margin-bottom:.2rem}
+.hotel-text .htag{font-family:'Golos Text';font-weight:700;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:#F2EFD6;display:block;margin-bottom:.7rem}
+.hotel-text p{color:rgba(255,255,255,.92);font-size:1rem}
 .hotel-feats{list-style:none;margin-top:1.1rem;display:flex;flex-direction:column;gap:.55rem}
-.hotel-feats li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink);font-size:.97rem}
+.hotel-feats li{display:flex;gap:.6rem;align-items:flex-start;color:#fff;font-size:.97rem}
 .hotel-feats li::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;background:var(--saffron);margin-top:4px}
 .hotel-photos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hotel-photos img{width:100%;height:100%;object-fit:cover;border-radius:10px;aspect-ratio:4/3}
@@ -332,10 +665,6 @@ footer a:hover{text-decoration:underline}
       <span><span class="dot"></span>10–21 марта 2027</span>
       <span><span class="dot"></span>Ковалам · юг Индии</span>
       <span><span class="dot"></span>Йога · пранаямы · Аюрведа</span>
-    </div>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="https://t.me/yogaparavani" data-cta="tg">Забронировать место</a>
-      <a class="btn btn-ghost" href="#price">Смотреть программу и цены</a>
     </div>
     <div class="seats">🌿 Мест в группе ограничено — осталось <b id="seats">7</b></div>
   </div>
@@ -445,18 +774,15 @@ footer a:hover{text-decoration:underline}
 <!-- PRICING -->
 <section class="pricing" id="price">
   <div class="wrap">
-    <span class="eyebrow reveal">Стоимость и проживание</span>
-    <h2 class="reveal">Выберите размещение</h2>
+    <span class="eyebrow reveal">🌿 Ковалам · 10–21 марта 2027</span>
+    <h2 class="reveal">Стоимость проживания</h2>
     <p class="price-note reveal">Доступно два формата: <b>одноместный номер</b> — вы живёте один, или <b>двухместный для двоих, кто едет вместе</b> (супруги, подруги, мама с дочкой). Подселения к незнакомым людям нет — вы никогда не делите номер с тем, кого не знаете.</p>
-    <div class="tier-banner reveal">
-      <div class="tb-title">Цена зависит от того, когда вы бронируете</div>
-      <div class="tier-rows">
-        <div class="tier best"><b>−150 €</b><span>Первым 5 участникам — скидка к любому тарифу ниже</span></div>
-        <div class="tier"><b>Базовая</b><span>Цена указана в карточках</span></div>
-        <div class="tier"><b>+100 €</b><span>При бронировании после 1 января 2027</span></div>
+    <div class="early-banner reveal">
+      <div class="eb-badge">−150 €</div>
+      <div class="eb-text">
+        <b>Для первых 5 мест — специальное предложение</b>
+        <span>Скидка 150 € на выбранный вариант размещения.</span>
       </div>
-      <div class="tier-hook">Например, двухместное размещение в Gods Own Villa — <b>от 1500 €/чел.</b> для первых пяти участников.</div>
-      <!-- TODO: подтвердить базовые цены на 2027 -->
     </div>
     <!-- PRITTWI RESORT -->
     <div class="hotel-block">
@@ -484,15 +810,31 @@ footer a:hover{text-decoration:underline}
           <span class="price-tag">Выбор большинства</span>
           <h3>Sea View</h3>
           <p class="room">Номер с видом на море, 3-разовое питание</p>
-          <div class="price-line"><span class="occ">Одноместный</span><span class="val">2650 €</span></div>
-          <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">2150 € / чел.</span></div>
+          <div class="price-block">
+            <div class="occ-label">Одноместный</div>
+            <div class="price-row"><span>до 1 января</span><b>2700 €</b></div>
+            <div class="price-row after"><span>после 1 января</span><b>2800 €</b></div>
+          </div>
+          <div class="price-block">
+            <div class="occ-label">Двухместный (для двоих)</div>
+            <div class="price-row"><span>до 1 января</span><b>2200 € / чел.</b></div>
+            <div class="price-row after"><span>после 1 января</span><b>2300 € / чел.</b></div>
+          </div>
           <p class="price-foot">11 ночей · вид на море · питание включено</p>
         </div>
         <div class="price-card reveal">
           <h3>Panoramic Sea View</h3>
           <p class="room">Лучшие комнаты с панорамой океана</p>
-          <div class="price-line"><span class="occ">Одноместный</span><span class="val">2850 €</span></div>
-          <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">2450 € / чел.</span></div>
+          <div class="price-block">
+            <div class="occ-label">Одноместный</div>
+            <div class="price-row"><span>до 1 января</span><b>2900 €</b></div>
+            <div class="price-row after"><span>после 1 января</span><b>3000 €</b></div>
+          </div>
+          <div class="price-block">
+            <div class="occ-label">Двухместный (для двоих)</div>
+            <div class="price-row"><span>до 1 января</span><b>2500 € / чел.</b></div>
+            <div class="price-row after"><span>после 1 января</span><b>2600 € / чел.</b></div>
+          </div>
           <p class="price-foot">11 ночей · панорама моря · питание включено</p>
         </div>
       </div>
@@ -521,8 +863,16 @@ footer a:hover{text-decoration:underline}
         <div class="price-card reveal">
           <h3>Gods Own Villa</h3>
           <p class="room">Номер с балконом, без питания</p>
-          <div class="price-line"><span class="occ">Одноместный</span><span class="val">1850 €</span></div>
-          <div class="price-line"><span class="occ">Двухместный (для двоих)</span><span class="val">1650 € / чел.</span></div>
+          <div class="price-block">
+            <div class="occ-label">Одноместный</div>
+            <div class="price-row"><span>до 1 января</span><b>1900 €</b></div>
+            <div class="price-row after"><span>после 1 января</span><b>2000 €</b></div>
+          </div>
+          <div class="price-block">
+            <div class="occ-label">Двухместный (для двоих)</div>
+            <div class="price-row"><span>до 1 января</span><b>1700 € / чел.</b></div>
+            <div class="price-row after"><span>после 1 января</span><b>1800 € / чел.</b></div>
+          </div>
           <p class="price-foot">11 ночей · рядом с клиникой · питание отдельно</p>
         </div>
       </div>
@@ -566,7 +916,7 @@ footer a:hover{text-decoration:underline}
 <!-- HOST -->
 <section class="host">
   <div class="wrap split">
-    <div class="split-img reveal"><img src="img/yoga-beach-lighthouse.jpg" alt="Татьяна Ищенко, практика йоги на пляже Ковалама" loading="lazy"></div>
+    <div class="split-img reveal"><img src="img/tanya-host.jpg" alt="Татьяна Ищенко — организатор ретрита, в Керале" loading="lazy"></div>
     <div class="split-text reveal">
       <span class="eyebrow">Кто ведёт</span>
       <h2>Татьяна Ищенко</h2>
