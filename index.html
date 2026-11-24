@@ -38,8 +38,6 @@
   "description": "11 дней аюрведической панчакармы, йога и пранаямы на берегу океана в Керале.",
   "organizer": { "@type": "Person", "name": "Татьяна Ищенко", "url": "https://t.me/yogaparavani" },
   "offers": [
-    { "@type": "Offer", "name": "Gods Own Villa, 2-местный (для двоих)", "price": "1700", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" },
-    { "@type": "Offer", "name": "Prittwi Resort, Sea View, 1-местный", "price": "2700", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" },
     { "@type": "Offer", "name": "Prittwi Resort, Panoramic Sea View, 1-местный", "price": "2900", "priceCurrency": "EUR", "availability": "https://schema.org/LimitedAvailability" }
   ]
 }
@@ -524,37 +522,15 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
 .pricing{background:var(--olive)}
 .pricing .eyebrow{color:#F2EFD6}
 .pricing > .wrap > h2{color:#fff}
-.price-note{max-width:60ch;color:rgba(255,255,255,.92);margin-bottom:.6rem}
-.price-note b{color:#fff}
-
-/* первым 5 — скидка 150 € (отдельно выделено) */
-.early-banner{margin:1.6rem 0 0;background:var(--ivory);border:2px solid var(--saffron);border-radius:var(--radius);padding:1.2rem 1.5rem;display:flex;align-items:center;gap:1.2rem;box-shadow:var(--shadow)}
-.eb-badge{font-family:'Cormorant',serif;font-size:2.3rem;font-weight:600;color:#fff;background:var(--saffron);border-radius:14px;padding:.25rem 1.1rem;line-height:1.1;white-space:nowrap}
-.eb-text{display:flex;flex-direction:column}
-.eb-text b{font-size:1.15rem;color:var(--terracotta-deep)}
-.eb-text span{font-size:.95rem;color:var(--ink-soft)}
-@media(max-width:600px){.early-banner{flex-direction:column;align-items:flex-start;gap:.7rem}}
-
-.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;margin-top:2.4rem}
 .price-card{
-  border:1.5px solid rgba(181,87,46,.18);border-radius:var(--radius);padding:2rem 1.7rem;
-  background:var(--ivory);position:relative;display:flex;flex-direction:column;
+  max-width:31rem;margin-top:2rem;border:1.5px solid var(--saffron);border-radius:var(--radius);padding:2rem 1.7rem;
+  background:var(--ivory);box-shadow:var(--shadow);
 }
-.price-card.featured{border-color:var(--saffron);background:linear-gradient(180deg,#FFF8EC,var(--ivory));box-shadow:var(--shadow);transform:scale(1.02)}
-.price-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--saffron);color:var(--white);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.35rem .9rem;border-radius:100px;white-space:nowrap}
-.price-card h3{color:var(--terracotta-deep);font-size:1.5rem;margin-bottom:.2rem}
-.price-card .room{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.2rem}
-.price-line{display:flex;justify-content:space-between;align-items:baseline;padding:.55rem 0;border-top:1px dashed rgba(181,87,46,.25)}
+.price-card h3{color:var(--terracotta-deep);font-size:1.5rem;margin-bottom:.65rem}
+.price-line{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.25rem 1rem;padding:.55rem 0;border-top:1px dashed rgba(181,87,46,.25)}
 .price-line .occ{font-size:.95rem;color:var(--ink-soft)}
-.price-line .val{font-family:'Cormorant',serif;font-size:1.7rem;font-weight:600;color:var(--ink)}
-/* детализация цены по датам */
-.price-block{padding:.85rem 0;border-top:1px dashed rgba(181,87,46,.25)}
-.occ-label{font-weight:600;font-size:.96rem;color:var(--ink);margin-bottom:.4rem}
-.price-row{display:flex;justify-content:space-between;align-items:baseline;padding:.12rem 0}
-.price-row span{font-size:.9rem;color:var(--ink-soft)}
-.price-row b{font-family:'Cormorant',serif;font-size:1.35rem;font-weight:600;color:var(--ink)}
-.price-row.after span,.price-row.after b{color:var(--terracotta)}
-.price-foot{margin-top:auto;padding-top:1.2rem;font-size:.84rem;color:var(--ink-soft)}
+.price-line .val{font-family:'Cormorant',serif;font-size:1.7rem;font-weight:600;color:var(--ink);white-space:nowrap}
+.price-foot{margin:.35rem 0 0;font-size:.9rem;color:var(--ink-soft)}
 
 /* per-hotel blocks */
 .hotel-block{margin-top:3.2rem;padding-top:3rem;border-top:1px solid rgba(255,255,255,.22)}
@@ -568,8 +544,6 @@ section{padding:clamp(4rem,9vw,7rem) 0;position:relative}
 .hotel-photos{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .hotel-photos img{width:100%;height:100%;object-fit:cover;border-radius:10px;aspect-ratio:4/3}
 .hotel-photos img.big{grid-column:1 / -1;aspect-ratio:16/9}
-.hotel-block .price-grid{margin-top:2rem}
-.price-grid.single{grid-template-columns:repeat(auto-fit,minmax(260px,340px));justify-content:start}
 
 .incl-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem}
 .incl-box{background:var(--ivory-warm);border-radius:var(--radius);padding:1.8rem}
@@ -632,7 +606,6 @@ footer a:hover{text-decoration:underline}
   .split-img{order:-1}
   .incl-grid{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr}
-  .price-card.featured{transform:none}
   .hotel-grid{grid-template-columns:1fr}
   .scenery{grid-template-columns:1fr 1fr}
   .pay{padding:1.6rem}
@@ -658,7 +631,7 @@ footer a:hover{text-decoration:underline}
       <span><span class="dot"></span>Ковалам · юг Индии</span>
       <span><span class="dot"></span>Йога · пранаямы · Аюрведа</span>
     </div>
-    <div class="seats">🌿 Мест в группе ограничено — осталось <b id="seats">7</b></div>
+    <div class="seats">🌿 Осталось <b>1 место</b> в группе</div>
   </div>
 </header>
 
@@ -767,15 +740,7 @@ footer a:hover{text-decoration:underline}
 <section class="pricing" id="price">
   <div class="wrap">
     <span class="eyebrow reveal">🌿 Ковалам · 10–21 марта 2027</span>
-    <h2 class="reveal">Стоимость проживания</h2>
-    <p class="price-note reveal">Доступно два формата: <b>одноместный номер</b> — вы живёте один, или <b>двухместный для двоих, кто едет вместе</b> (супруги, подруги, мама с дочкой). Подселения к незнакомым людям нет — вы никогда не делите номер с тем, кого не знаете.</p>
-    <div class="early-banner reveal">
-      <div class="eb-badge">−150 €</div>
-      <div class="eb-text">
-        <b>Для первых 5 мест — специальное предложение</b>
-        <span>Скидка 150 € на выбранный вариант размещения.</span>
-      </div>
-    </div>
+    <h2 class="reveal">Размещение и стоимость</h2>
     <!-- PRITTWI RESORT -->
     <div class="hotel-block">
       <div class="hotel-grid">
@@ -797,76 +762,13 @@ footer a:hover{text-decoration:underline}
           <!-- TODO: добавить реальные фото номеров Prittwi Resort -->
         </div>
       </div>
-      <div class="price-grid">
-        <div class="price-card featured reveal">
-          <span class="price-tag">Выбор большинства</span>
-          <h3>Sea View</h3>
-          <p class="room">Номер с видом на море, 3-разовое питание</p>
-          <div class="price-block">
-            <div class="occ-label">Одноместный</div>
-            <div class="price-row"><span>до 1 января</span><b>2700 €</b></div>
-            <div class="price-row after"><span>после 1 января</span><b>2800 €</b></div>
-          </div>
-          <div class="price-block">
-            <div class="occ-label">Двухместный (для двоих)</div>
-            <div class="price-row"><span>до 1 января</span><b>2200 € / чел.</b></div>
-            <div class="price-row after"><span>после 1 января</span><b>2300 € / чел.</b></div>
-          </div>
-          <p class="price-foot">11 ночей · вид на море · питание включено</p>
+      <div class="price-card reveal">
+        <h3>Panoramic Sea View</h3>
+        <div class="price-line">
+          <span class="occ">Одноместное размещение</span>
+          <b class="val">2 900 €</b>
         </div>
-        <div class="price-card reveal">
-          <h3>Panoramic Sea View</h3>
-          <p class="room">Лучшие комнаты с панорамой океана</p>
-          <div class="price-block">
-            <div class="occ-label">Одноместный</div>
-            <div class="price-row"><span>до 1 января</span><b>2900 €</b></div>
-            <div class="price-row after"><span>после 1 января</span><b>3000 €</b></div>
-          </div>
-          <div class="price-block">
-            <div class="occ-label">Двухместный (для двоих)</div>
-            <div class="price-row"><span>до 1 января</span><b>2500 € / чел.</b></div>
-            <div class="price-row after"><span>после 1 января</span><b>2600 € / чел.</b></div>
-          </div>
-          <p class="price-foot">11 ночей · панорама моря · питание включено</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- GODS OWN VILLA -->
-    <div class="hotel-block">
-      <div class="hotel-grid">
-        <div class="hotel-text reveal">
-          <span class="htag">Отель рядом · уютный вариант</span>
-          <h3>Gods Own Villa</h3>
-          <p>Отель в двух шагах от клиники. Просторные номера с собственным балконом и кондиционером, спокойная домашняя атмосфера. Питание не включено — при желании его можно брать отдельно в отеле при клинике (Prittwi Resort).</p>
-          <ul class="hotel-feats">
-            <li>Просторные номера с балконом и кондиционером</li>
-            <li>Близко к клинике и пляжу</li>
-            <li>Питание не включено, можно докупить в отеле при клинике</li>
-          </ul>
-        </div>
-        <div class="hotel-photos reveal">
-          <img class="big" src="img/villa-night.jpg" alt="Gods Own Villa вечером" loading="lazy">
-          <img src="img/room-1.jpg" alt="Номер Gods Own Villa" loading="lazy">
-          <img src="img/room-2.jpg" alt="Номер Gods Own Villa с балконом" loading="lazy">
-        </div>
-      </div>
-      <div class="price-grid single">
-        <div class="price-card reveal">
-          <h3>Gods Own Villa</h3>
-          <p class="room">Номер с балконом, без питания</p>
-          <div class="price-block">
-            <div class="occ-label">Одноместный</div>
-            <div class="price-row"><span>до 1 января</span><b>1900 €</b></div>
-            <div class="price-row after"><span>после 1 января</span><b>2000 €</b></div>
-          </div>
-          <div class="price-block">
-            <div class="occ-label">Двухместный (для двоих)</div>
-            <div class="price-row"><span>до 1 января</span><b>1700 € / чел.</b></div>
-            <div class="price-row after"><span>после 1 января</span><b>1800 € / чел.</b></div>
-          </div>
-          <p class="price-foot">11 ночей · рядом с клиникой · питание отдельно</p>
-        </div>
+        <p class="price-foot">11 ночей · панорамный вид на океан · 3-разовое питание</p>
       </div>
     </div>
 
@@ -874,7 +776,8 @@ footer a:hover{text-decoration:underline}
       <div class="incl-box yes reveal">
         <h3>Включено</h3>
         <ul>
-          <li>Проживание 11 ночей в выбранном размещении</li>
+          <li>11 ночей в Prittwi Resort, номер Panoramic Sea View</li>
+          <li>Трёхразовое аюрведическое питание</li>
           <li>Аюрведа-программа на 11 дней, назначается врачом</li>
           <li>Утренние практики йоги и пранаямы</li>
           <li>Экскурсия по программе</li>
@@ -895,7 +798,7 @@ footer a:hover{text-decoration:underline}
     <div class="pay reveal">
       <div><h3>Предоплата 1000 €</h3><p>Бронирует жильё и место в клинике. Вносится наличными при встрече или переводом на карту в рублях по курсу евро на день оплаты.</p></div>
       <div><h3>Возврат</h3><p>До <span class="accent">10 декабря 2026</span> предоплата возвратная. После — невозвратная, но вы можете передать своё место другому человеку.</p></div>
-      <div><h3>Остаток</h3><p>Вносится наличными по прилёте в Кералу. <span class="accent">Скидка 100 €</span> тем, кто уже путешествовал с Татьяной.</p></div>
+      <div><h3>Остаток</h3><p>Вносится наличными по прилёте в Кералу.</p></div>
     </div>
 
     <div class="cta-row reveal" style="margin-top:2.4rem">
@@ -927,7 +830,7 @@ footer a:hover{text-decoration:underline}
     <div class="reveal" style="margin-top:1.5rem">
       <div class="acc-item">
         <button class="acc-head">Еду один — как с проживанием?<span class="ic">+</span></button>
-        <div class="acc-body"><p>Для вас есть одноместный номер — вы живёте один. Подселения к незнакомым людям нет. Двухместный номер можно взять только с тем, с кем вы едете вместе.</p></div>
+        <div class="acc-body"><p>Вам доступен одноместный номер Panoramic Sea View с панорамным видом на океан в Prittwi Resort.</p></div>
       </div>
       <div class="acc-item">
         <button class="acc-head">Я никогда не занимался йогой — мне подойдёт?<span class="ic">+</span></button>
@@ -962,12 +865,12 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <span class="eyebrow" style="color:var(--saffron)">10–21 марта 2027 · Ковалам</span>
     <h2>Подарите себе перезагрузку</h2>
-    <p>Количество мест и номеров с видом на море ограничено. Забронируйте, пока есть выбор.</p>
+    <p>Доступен одноместный номер Panoramic Sea View в Prittwi Resort.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="https://t.me/yogaparavani" data-cta="tg">Забронировать в Telegram</a>
       <a class="btn btn-wa" href="https://wa.me/79214117270" data-cta="wa">Написать в WhatsApp</a>
     </div>
-    <div class="seats">🌿 Осталось <b id="seats2">7</b> мест в группе</div>
+    <div class="seats">🌿 Осталось <b>1 место</b> в группе</div>
   </div>
 </section>
 
@@ -1013,11 +916,6 @@ var io=new IntersectionObserver(function(entries){
   entries.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);} });
 },{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
-
-// seats counter — поменять число при необходимости
-var SEATS=7;
-document.getElementById('seats').textContent=SEATS;
-document.getElementById('seats2').textContent=SEATS;
 
 // Yandex.Metrika goals (вставьте свой счётчик вместо YM_COUNTER_ID)
 document.querySelectorAll('[data-cta]').forEach(function(a){
